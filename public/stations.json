@@ -1,0 +1,2880 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-06-01T08:52:28Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 10207954923,
+  "lat": 41.2536173,
+  "lon": 69.3046480,
+  "tags": {
+    "access": "permit",
+    "amenity": "charging_station"
+  }
+},
+{
+  "type": "node",
+  "id": 11051061314,
+  "lat": 41.3120182,
+  "lon": 69.2850859,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "authentication:app": "yes",
+    "brand": "TOK BOR",
+    "capacity": "2",
+    "fee": "yes",
+    "image": "https://drive.google.com/file/d/1VX3oJ0Ubp1qNlhJNTnU4GjEXUFXKQVi7/view?usp=sharing",
+    "name": "Tok Bor",
+    "operator": "OOO \"TOK BOR\"",
+    "payment:app": "yes",
+    "ref": "UZ029",
+    "socket:gb_dc": "2",
+    "socket:gb_dc:current": "400",
+    "website": "https://tokbor.uz/"
+  }
+},
+{
+  "type": "node",
+  "id": 11740455470,
+  "lat": 41.3263942,
+  "lon": 69.2115984,
+  "tags": {
+    "access": "permissive",
+    "amenity": "charging_station",
+    "brand": "GreenTE \"UZELTEXSANOAT\"",
+    "capacity": "1",
+    "contact:phone": "+998 880 171 088",
+    "fee": "yes",
+    "name:ru": "GreenTe Uzeltexsanoat",
+    "operator": "GreenTE",
+    "payment:app": "yes",
+    "phone": "+998 881 006 339",
+    "phone:mobile": "+998 881 001 881",
+    "website": "greente.uz"
+  }
+},
+{
+  "type": "node",
+  "id": 11740468569,
+  "lat": 41.2373221,
+  "lon": 69.2142228,
+  "tags": {
+    "access": "permissive",
+    "amenity": "charging_station",
+    "brand": "GreenTE JES",
+    "capacity": "1",
+    "contact:phone": "+998 880 171 088",
+    "fee": "yes",
+    "name": "Зарядная станция",
+    "name:en": "GreenTE JES",
+    "name:ru": "GreenTE JES",
+    "operator": "TOSHELECTROAPPARAT",
+    "payment:app": "yes",
+    "phone": "+998 881 006 339",
+    "phone:mobile": "+998 881 001 881",
+    "website": "https://greente.uz/"
+  }
+},
+{
+  "type": "node",
+  "id": 11740474969,
+  "lat": 41.3082241,
+  "lon": 69.2764508,
+  "tags": {
+    "access": "private",
+    "amenity": "charging_station",
+    "brand": "GreenTE Uzautosanoat",
+    "capacity": "2",
+    "contact:phone": "+998 880 171 088",
+    "fee": "yes",
+    "name": "Зарядная станция",
+    "name:ru": "GreenTE Uzautosanoat",
+    "operator": "TOSHELECTROAPPARAT",
+    "payment:app": "yes",
+    "phone": "+998 881 006 339",
+    "phone:mobile": "+998 881 001 881",
+    "website": "https://greente.uz/"
+  }
+},
+{
+  "type": "node",
+  "id": 11740475070,
+  "lat": 41.3283727,
+  "lon": 69.2850139,
+  "tags": {
+    "access": "private",
+    "amenity": "charging_station",
+    "brand": "GreenTE АО \"НЭС\"",
+    "capacity": "2",
+    "contact:phone": "+998 880 171 088",
+    "fee": "yes",
+    "name": "Зарядная станция",
+    "name:ru": "GreenTE АО \"НЭС\"",
+    "operator": "GreenTE",
+    "payment:app": "yes",
+    "phone": "+998 881 006 339",
+    "phone:mobile": "+998 881 001 881",
+    "power": "120"
+  }
+},
+{
+  "type": "node",
+  "id": 11740480369,
+  "lat": 41.2764028,
+  "lon": 69.3023206,
+  "tags": {
+    "access": "permissive",
+    "amenity": "charging_station",
+    "brand": "GreenTE Uzelectroapparat-electroshield",
+    "contact:phone": "+998 880 171 088",
+    "fee": "yes",
+    "name": "Зарядная станция",
+    "name:ru": "GreenTE Uzelectroapparat-electroshield",
+    "operator": "GreenTE",
+    "payment:app": "yes",
+    "phone": "+998 881 006 339",
+    "phone:mobile": "+998 881 001 881",
+    "website": "https://greente.uz"
+  }
+},
+{
+  "type": "node",
+  "id": 11740483569,
+  "lat": 41.2785841,
+  "lon": 69.3067075,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "GreenTE \"TOSHELECTROAPPARAT\"",
+    "capacity": "3",
+    "contact:phone": "+998 880 171 088",
+    "description": "7 (120)",
+    "fee": "yes",
+    "name": "Зарядная станция",
+    "name:ru": "GreenTE \"TOSHELECTROAPPARAT\"",
+    "operator": "GreenTE",
+    "payment:app": "yes",
+    "phone": "+998 881 006 339",
+    "phone:mobile": "+998 881 001 881"
+  }
+},
+{
+  "type": "node",
+  "id": 11845813269,
+  "lat": 41.2798840,
+  "lon": 69.2187149,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "TOK BOR",
+    "capacity": "2",
+    "fee": "yes",
+    "name": "Tok Bor",
+    "operator": "OOO \"TOK BOR\"",
+    "payment:app": "yes",
+    "ref": "UZ287",
+    "website": "https://tokbor.uz/"
+  }
+},
+{
+  "type": "node",
+  "id": 11851122904,
+  "lat": 41.2755374,
+  "lon": 69.2237122,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "TOK BOR",
+    "capacity": "2",
+    "fee": "yes",
+    "name": "Tok Bor",
+    "operator": "OOO \"TOK BOR\"",
+    "payment:app": "yes",
+    "ref": "UZ064",
+    "website": "https://tokbor.uz/"
+  }
+},
+{
+  "type": "node",
+  "id": 11862402473,
+  "lat": 41.2826536,
+  "lon": 69.2224778,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "TOK BOR",
+    "capacity": "2",
+    "fee": "yes",
+    "name": "Tok Bor",
+    "operator": "OOO \"TOK BOR\"",
+    "payment:app": "yes",
+    "ref": "UZ450",
+    "website": "https://tokbor.uz/"
+  }
+},
+{
+  "type": "node",
+  "id": 11868077057,
+  "lat": 41.3129674,
+  "lon": 69.3320907,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "TOK BOR",
+    "capacity": "2",
+    "fee": "yes",
+    "name": "Tok Bor",
+    "operator": "Tok Bor",
+    "payment:app": "yes",
+    "ref": "UZ002",
+    "website": "https://tokbor.uz/"
+  }
+},
+{
+  "type": "node",
+  "id": 11868077058,
+  "lat": 41.3393251,
+  "lon": 69.1779705,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "TOK BOR",
+    "capacity": "3",
+    "fee": "yes",
+    "name": "TokBor",
+    "operator": "Tok Bor",
+    "payment:app": "yes",
+    "ref": "UZ334 UZ416",
+    "website": "https://tokbor.uz/"
+  }
+},
+{
+  "type": "node",
+  "id": 11871652734,
+  "lat": 41.3281208,
+  "lon": 69.2655065,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "TOK BOR",
+    "capacity": "2",
+    "covered": "yes",
+    "fee": "yes",
+    "name": "Tok Bor",
+    "operator": "OOO \"TOK BOR\"",
+    "payment:app": "yes",
+    "ref": "UZ004",
+    "website": "https://tokbor.uz/"
+  }
+},
+{
+  "type": "node",
+  "id": 11871652735,
+  "lat": 41.3283678,
+  "lon": 69.2652307,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "TOK BOR",
+    "capacity": "2",
+    "covered": "yes",
+    "fee": "yes",
+    "level": "2",
+    "name": "Tok Bor",
+    "operator": "OOO \"TOK BOR\"",
+    "payment:app": "yes",
+    "ref": "UZ046",
+    "website": "https://tokbor.uz/"
+  }
+},
+{
+  "type": "node",
+  "id": 11871652736,
+  "lat": 41.3283805,
+  "lon": 69.2653108,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "TOK BOR",
+    "capacity": "2",
+    "covered": "yes",
+    "fee": "yes",
+    "level": "2",
+    "name": "Tok Bor",
+    "operator": "OOO \"TOK BOR\"",
+    "payment:app": "yes",
+    "ref": "UZ126",
+    "website": "https://tokbor.uz/"
+  }
+},
+{
+  "type": "node",
+  "id": 11871652737,
+  "lat": 41.3395501,
+  "lon": 69.2546030,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "TOK BOR",
+    "capacity": "2",
+    "covered": "yes",
+    "fee": "yes",
+    "level": "-1",
+    "operator": "OOO \"TOK BOR\"",
+    "payment:app": "yes",
+    "ref": "TokBor UZ005",
+    "website": "https://tokbor.uz/"
+  }
+},
+{
+  "type": "node",
+  "id": 11871652738,
+  "lat": 41.3395732,
+  "lon": 69.2545306,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "TOK BOR",
+    "capacity": "7",
+    "covered": "yes",
+    "fee": "yes",
+    "level": "-1",
+    "operator": "OOO \"TOK BOR\"",
+    "payment:app": "yes",
+    "ref": "TokBor UZ006",
+    "website": "https://tokbor.uz/"
+  }
+},
+{
+  "type": "node",
+  "id": 11871652739,
+  "lat": 41.3039865,
+  "lon": 69.3221655,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "TOK BOR",
+    "capacity": "2",
+    "fee": "yes",
+    "name": "Tok Bor",
+    "operator": "OOO \"TOK BOR\"",
+    "payment:app": "yes",
+    "ref": "UZ007",
+    "website": "https://tokbor.uz/"
+  }
+},
+{
+  "type": "node",
+  "id": 11871652740,
+  "lat": 41.3494275,
+  "lon": 69.1780460,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "TOK BOR",
+    "capacity": "2",
+    "fee": "yes",
+    "name": "Tok Bor",
+    "operator": "OOO \"TOK BOR\"",
+    "payment:app": "yes",
+    "ref": "UZ011",
+    "website": "https://tokbor.uz/"
+  }
+},
+{
+  "type": "node",
+  "id": 11871652741,
+  "lat": 41.3288741,
+  "lon": 69.3133242,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "TOK BOR",
+    "capacity": "1",
+    "covered": "yes",
+    "fee": "yes",
+    "name": "Tok Bor",
+    "operator": "OOO \"TOK BOR\"",
+    "payment:app": "yes",
+    "ref": "UZ014",
+    "website": "https://tokbor.uz/"
+  }
+},
+{
+  "type": "node",
+  "id": 11871652742,
+  "lat": 41.3560063,
+  "lon": 69.2039676,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "TOK BOR",
+    "capacity": "2",
+    "fee": "yes",
+    "image": "https://drive.google.com/file/d/1VX3oJ0Ubp1qNlhJNTnU4GjEXUFXKQVi7/view?usp=sharing",
+    "name": "Tok Bor",
+    "operator": "OOO \"TOK BOR\"",
+    "payment:app": "yes",
+    "ref": "UZ015",
+    "website": "https://tokbor.uz/"
+  }
+},
+{
+  "type": "node",
+  "id": 11876772765,
+  "lat": 41.3491263,
+  "lon": 69.1662375,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "TOK BOR",
+    "capacity": "2",
+    "charge": "2850 сум/кВт*ч",
+    "fee": "yes",
+    "operator": "OOO \"TO BOR\"",
+    "payment:app": "yes",
+    "ref": "TokBor UZ390",
+    "website": "https://tokbor.uz/"
+  }
+},
+{
+  "type": "node",
+  "id": 11907695288,
+  "lat": 41.3483374,
+  "lon": 69.2379232,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "TOK BOR",
+    "capacity": "3",
+    "fee": "yes",
+    "name": "TokBor +HYBRID",
+    "operator": "OOO \"TOK BOR\"",
+    "payment:app": "yes",
+    "ref": "UZ174 UZ415",
+    "website": "https://tokbor.uz/"
+  }
+},
+{
+  "type": "node",
+  "id": 11907695289,
+  "lat": 41.3072143,
+  "lon": 69.2956824,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "TOK BOR",
+    "capacity": "3",
+    "fee": "yes",
+    "name": "TokBor",
+    "operator": "OOO \"TOK BOR\"",
+    "payment:app": "yes",
+    "ref": "UZ079 UZ414",
+    "website": "https://tokbor.uz/"
+  }
+},
+{
+  "type": "node",
+  "id": 11911609934,
+  "lat": 41.3720149,
+  "lon": 69.2864849,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "TOK BOR",
+    "capacity": "4",
+    "fee": "yes",
+    "name": "TokBor",
+    "operator": "OOO \"TOK BOR\"",
+    "payment:app": "yes",
+    "ref": "UZ139, UZ419, UZ420",
+    "website": "https://tokbor.uz/"
+  }
+},
+{
+  "type": "node",
+  "id": 11957602326,
+  "lat": 41.2440181,
+  "lon": 69.3097280,
+  "tags": {
+    "amenity": "charging_station"
+  }
+},
+{
+  "type": "node",
+  "id": 11957602327,
+  "lat": 41.2529437,
+  "lon": 69.3125832,
+  "tags": {
+    "amenity": "charging_station",
+    "motorcar": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 11957774369,
+  "lat": 41.3606875,
+  "lon": 69.2868321,
+  "tags": {
+    "access": "private",
+    "amenity": "charging_station",
+    "brand": "GreenTE АО \"НЭС\"",
+    "capacity": "2",
+    "charging_station:output": "120кВт",
+    "contact:phone": "+998 880 171 088",
+    "fee": "yes",
+    "operator": "GreenTE",
+    "payment:app": "yes",
+    "phone": "+998 881 006 339",
+    "phone:mobile": "+998 881 001 881",
+    "website": "https://greente.uz/"
+  }
+},
+{
+  "type": "node",
+  "id": 11972138047,
+  "lat": 41.2444850,
+  "lon": 69.3037440,
+  "tags": {
+    "amenity": "charging_station",
+    "capacity": "2",
+    "fee": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 12005347701,
+  "lat": 41.3133610,
+  "lon": 69.3312519,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "TOK BOR",
+    "capacity": "3",
+    "fee": "yes",
+    "name": "Tok Bor",
+    "operator": "OOO \"TOK BOR\"",
+    "payment:app": "yes",
+    "ref": "UZ437, UZ459",
+    "website": "https://tokbor.uz/"
+  }
+},
+{
+  "type": "node",
+  "id": 12005347702,
+  "lat": 41.3142024,
+  "lon": 69.3284150,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "TOK BOR",
+    "capacity": "2",
+    "fee": "yes",
+    "name": "Tok Bor",
+    "operator": "OOO \"TOK BOR\"",
+    "payment:app": "yes",
+    "ref": "UZ072",
+    "website": "https://tokbor.uz/"
+  }
+},
+{
+  "type": "node",
+  "id": 12005347708,
+  "lat": 41.3244042,
+  "lon": 69.2667700,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "TOK BOR",
+    "capacity": "5",
+    "fee": "yes",
+    "name": "Tok Bor",
+    "operator": "OOO \"TOK BOR\"",
+    "payment:app": "yes",
+    "ref": "UZ463",
+    "website": "https://tokbor.uz/"
+  }
+},
+{
+  "type": "node",
+  "id": 12005347709,
+  "lat": 41.3490317,
+  "lon": 69.1800405,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "TOK BOR",
+    "capacity": "1",
+    "fee": "yes",
+    "name": "Tok Bor",
+    "operator": "OOO \"TOK BOR\"",
+    "payment:app": "yes",
+    "ref": "UZ345",
+    "website": "https://tokbor.uz/"
+  }
+},
+{
+  "type": "node",
+  "id": 12008940987,
+  "lat": 41.3345314,
+  "lon": 69.1641293,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "TOK BOR",
+    "capacity": "3",
+    "fee": "yes",
+    "image": "https://drive.google.com/file/d/1VX3oJ0Ubp1qNlhJNTnU4GjEXUFXKQVi7/view?usp=drive_link",
+    "name": "Tok Bor",
+    "operator": "OOO \"TOK BOR\"",
+    "payment:app": "yes",
+    "ref": "UZ255 UZ485",
+    "website": "https://tokbor.uz/"
+  }
+},
+{
+  "type": "node",
+  "id": 12025214706,
+  "lat": 41.3300884,
+  "lon": 69.2391214,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "TOK BOR",
+    "capacity": "3",
+    "fee": "yes",
+    "image": "https://drive.google.com/file/d/1VX3oJ0Ubp1qNlhJNTnU4GjEXUFXKQVi7/view?usp=drive_link",
+    "name": "Tok Bor",
+    "operator": "OOO \"TOK BOR\"",
+    "payment:app": "yes",
+    "ref": "UZ481, UZ505",
+    "website": "https://tokbor.uz/"
+  }
+},
+{
+  "type": "node",
+  "id": 12025214707,
+  "lat": 41.2662752,
+  "lon": 69.3151367,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "TOK BOR",
+    "capacity": "1",
+    "fee": "yes",
+    "image": "https://drive.google.com/file/d/1VX3oJ0Ubp1qNlhJNTnU4GjEXUFXKQVi7/view?usp=drive_link",
+    "name": "Tok Bor",
+    "operator": "OOO \"TOK BOR\"",
+    "payment:app": "yes",
+    "ref": "UZ400",
+    "website": "https://tokbor.uz/"
+  }
+},
+{
+  "type": "node",
+  "id": 12025214708,
+  "lat": 41.2735377,
+  "lon": 69.3335420,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "TOK BOR",
+    "capacity": "1",
+    "fee": "yes",
+    "image": "https://drive.google.com/file/d/1VX3oJ0Ubp1qNlhJNTnU4GjEXUFXKQVi7/view?usp=drive_link",
+    "name": "Tok Bor",
+    "operator": "OOO \"TOK BOR\"",
+    "payment:app": "yes",
+    "ref": "UZ504",
+    "website": "https://tokbor.uz/"
+  }
+},
+{
+  "type": "node",
+  "id": 12049415393,
+  "lat": 41.3097663,
+  "lon": 69.2985303,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "TOK BOR",
+    "capacity": "2",
+    "fee": "yes",
+    "image": "https://drive.google.com/file/d/1VX3oJ0Ubp1qNlhJNTnU4GjEXUFXKQVi7/view?usp=sharing",
+    "name": "Tok Bor",
+    "operator": "OOO \"TOK BOR\"",
+    "payment:app": "yes",
+    "ref": "UZ031",
+    "website": "https://tokbor.uz/"
+  }
+},
+{
+  "type": "node",
+  "id": 12049415394,
+  "lat": 41.3670975,
+  "lon": 69.2909119,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "TOK BOR",
+    "capacity": "2",
+    "covered": "yes",
+    "fee": "yes",
+    "image": "https://drive.google.com/file/d/1VX3oJ0Ubp1qNlhJNTnU4GjEXUFXKQVi7/view?usp=sharing",
+    "level": "-1",
+    "name": "Tok Bor",
+    "opening_hours": "07:00-23:00",
+    "operator": "OOO \"TOK BOR\"",
+    "payment:app": "yes",
+    "ref": "UZ032",
+    "website": "https://tokbor.uz/"
+  }
+},
+{
+  "type": "node",
+  "id": 12049415395,
+  "lat": 41.3674342,
+  "lon": 69.2906089,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "TOK BOR",
+    "capacity": "2",
+    "fee": "yes",
+    "image": "https://drive.google.com/file/d/1VX3oJ0Ubp1qNlhJNTnU4GjEXUFXKQVi7/view?usp=sharing",
+    "name": "Tok Bor",
+    "operator": "OOO \"TOK BOR\"",
+    "payment:app": "yes",
+    "ref": "UZ128",
+    "website": "https://tokbor.uz/"
+  }
+},
+{
+  "type": "node",
+  "id": 12049415396,
+  "lat": 41.2582409,
+  "lon": 69.1939841,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "TOK BOR",
+    "capacity": "2",
+    "fee": "yes",
+    "image": "https://drive.google.com/file/d/1VX3oJ0Ubp1qNlhJNTnU4GjEXUFXKQVi7/view?usp=sharingChery Samarkand 120kW",
+    "name": "Tok Bor",
+    "operator": "OOO \"TOK BOR\"",
+    "payment:app": "yes",
+    "ref": "UZ036",
+    "website": "https://tokbor.uz/"
+  }
+},
+{
+  "type": "node",
+  "id": 12049415397,
+  "lat": 41.3546225,
+  "lon": 69.3548413,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "TOK BOR",
+    "capacity": "2",
+    "fee": "yes",
+    "image": "https://drive.google.com/file/d/1VX3oJ0Ubp1qNlhJNTnU4GjEXUFXKQVi7/view?usp=sharing",
+    "name": "Tok Bor",
+    "operator": "OOO \"TOK BOR\"",
+    "payment:app": "yes",
+    "ref": "UZ037",
+    "website": "https://tokbor.uz/"
+  }
+},
+{
+  "type": "node",
+  "id": 12069581829,
+  "lat": 41.2779231,
+  "lon": 69.1978769,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "TOK BOR",
+    "capacity": "2",
+    "fee": "yes",
+    "name": "Tok Bor",
+    "operator": "OOO \"TOK BOR\"",
+    "payment:app": "yes",
+    "ref": "UZ038",
+    "website": "https://tokbor.uz/"
+  }
+},
+{
+  "type": "node",
+  "id": 12069628876,
+  "lat": 41.3274934,
+  "lon": 69.2932732,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "TOK BOR",
+    "capacity": "2",
+    "fee": "yes",
+    "name": "Tok Bor",
+    "operator": "OOO \"TOK BOR\"",
+    "payment:app": "yes",
+    "ref": "UZ051",
+    "website": "https://tokbor.uz/"
+  }
+},
+{
+  "type": "node",
+  "id": 12069628947,
+  "lat": 41.3182468,
+  "lon": 69.2809547,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "TOK BOR",
+    "capacity": "2",
+    "fee": "yes",
+    "name": "Tok Bor",
+    "operator": "OOO \"TOK BOR\"",
+    "payment:app": "yes",
+    "ref": "UZ057",
+    "website": "https://tokbor.uz/"
+  }
+},
+{
+  "type": "node",
+  "id": 12069632164,
+  "lat": 41.2882115,
+  "lon": 69.2852750,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "TOK BOR",
+    "capacity": "2",
+    "fee": "yes",
+    "name": "Tok Bor",
+    "operator": "OOO \"TOK BOR\"",
+    "payment:app": "yes",
+    "ref": "UZ042",
+    "website": "https://tokbor.uz/"
+  }
+},
+{
+  "type": "node",
+  "id": 12069632165,
+  "lat": 41.3478679,
+  "lon": 69.2858634,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "TOK BOR",
+    "capacity": "2",
+    "fee": "yes",
+    "name": "Tok Bor",
+    "operator": "OOO \"TOK BOR\"",
+    "payment:app": "yes",
+    "ref": "UZ049",
+    "website": "https://tokbor.uz/"
+  }
+},
+{
+  "type": "node",
+  "id": 12069670485,
+  "lat": 41.3562022,
+  "lon": 69.3350900,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "TOK BOR",
+    "capacity": "2",
+    "fee": "yes",
+    "name": "Tok Bor",
+    "operator": "OOO \"TOK BOR\"",
+    "payment:app": "yes",
+    "ref": "UZ062",
+    "website": "https://tokbor.uz/"
+  }
+},
+{
+  "type": "node",
+  "id": 12069683077,
+  "lat": 41.3664907,
+  "lon": 69.2862819,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "TOK BOR",
+    "capacity": "2",
+    "fee": "yes",
+    "name": "Tok Bor",
+    "operator": "OOO \"TOK BOR\"",
+    "payment:app": "yes",
+    "ref": "UZ063",
+    "website": "https://tokbor.uz/"
+  }
+},
+{
+  "type": "node",
+  "id": 12069753912,
+  "lat": 41.2548800,
+  "lon": 69.1968690,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "TOK BOR",
+    "capacity": "2",
+    "fee": "yes",
+    "name": "Tok Bor",
+    "operator": "OOO \"TOK BOR\"",
+    "payment:app": "yes",
+    "ref": "UZ070",
+    "website": "https://tokbor.uz/"
+  }
+},
+{
+  "type": "node",
+  "id": 12069805291,
+  "lat": 41.3235762,
+  "lon": 69.2831593,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "TOK BOR",
+    "capacity": "2",
+    "fee": "yes",
+    "name": "Tok Bor",
+    "operator": "OOO \"TOK BOR\"",
+    "payment:app": "yes",
+    "ref": "UZ074",
+    "website": "https://tokbor.uz/"
+  }
+},
+{
+  "type": "node",
+  "id": 12070952545,
+  "lat": 41.2728400,
+  "lon": 69.1692094,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "TOK BOR",
+    "capacity": "2",
+    "fee": "yes",
+    "name": "Tok Bor",
+    "operator": "OOO \"TOK BOR\"",
+    "payment:app": "yes",
+    "ref": "UZ087",
+    "website": "https://tokbor.uz/"
+  }
+},
+{
+  "type": "node",
+  "id": 12070970476,
+  "lat": 41.3108809,
+  "lon": 69.2827600,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "TOK BOR",
+    "capacity": "4",
+    "fee": "yes",
+    "name": "Tok Bor 80+200kW",
+    "operator": "OOO \"TOK BOR\"",
+    "payment:app": "yes",
+    "ref": "UZ084     UZ087"
+  }
+},
+{
+  "type": "node",
+  "id": 12071107556,
+  "lat": 41.2716364,
+  "lon": 69.2021885,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "TOK BOR",
+    "capacity": "2",
+    "fee": "yes",
+    "name": "Tok Bor",
+    "operator": "OOO \"TOK BOR\"",
+    "payment:app": "yes",
+    "ref": "UZ100",
+    "website": "https://tokbor.uz/"
+  }
+},
+{
+  "type": "node",
+  "id": 12071126325,
+  "lat": 41.3641193,
+  "lon": 69.3333181,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "TOK BOR",
+    "capacity": "2",
+    "fee": "yes",
+    "name": "Tok Bor",
+    "operator": "OOO \"TOK BOR\"",
+    "payment:app": "yes",
+    "ref": "UZ102",
+    "website": "https://tokbor.uz/"
+  }
+},
+{
+  "type": "node",
+  "id": 12071169477,
+  "lat": 41.2880598,
+  "lon": 69.2493087,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "TOK BOR",
+    "capacity": "2",
+    "fee": "yes",
+    "name": "Tok Bor",
+    "operator": "OOO \"TOK BOR\"",
+    "payment:app": "yes",
+    "ref": "UZ105",
+    "website": "https://tokbor.uz/"
+  }
+},
+{
+  "type": "node",
+  "id": 12071255863,
+  "lat": 41.2799399,
+  "lon": 69.2690291,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "TOK BOR",
+    "capacity": "4",
+    "fee": "yes",
+    "name": "Tok Bor",
+    "operator": "OOO \"TOK BOR\"",
+    "payment:app": "yes",
+    "ref": "UZ106     UZ107",
+    "website": "https://tokbor.uz/"
+  }
+},
+{
+  "type": "node",
+  "id": 12071284786,
+  "lat": 41.3209250,
+  "lon": 69.3633907,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "TOK BOR",
+    "capacity": "4",
+    "fee": "yes",
+    "name": "Tok Bor",
+    "operator": "OOO \"TOK BOR\"",
+    "payment:app": "yes",
+    "ref": "UZ108",
+    "website": "https://tokbor.uz/"
+  }
+},
+{
+  "type": "node",
+  "id": 12071294607,
+  "lat": 41.3662553,
+  "lon": 69.3166741,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "TOK BOR",
+    "capacity": "2",
+    "fee": "yes",
+    "name": "Tok Bor",
+    "operator": "OOO \"TOK BOR\"",
+    "payment:app": "yes",
+    "ref": "UZ109",
+    "website": "https://tokbor.uz/"
+  }
+},
+{
+  "type": "node",
+  "id": 12071294646,
+  "lat": 41.2652370,
+  "lon": 69.2434756,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "TOK BOR",
+    "capacity": "2",
+    "fee": "yes",
+    "name": "Tok Bor",
+    "operator": "OOO \"TOK BOR\"",
+    "payment:app": "yes",
+    "ref": "UZ112",
+    "website": "https://tokbor.uz/"
+  }
+},
+{
+  "type": "node",
+  "id": 12071294690,
+  "lat": 41.3072421,
+  "lon": 69.3520149,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "TOK BOR",
+    "capacity": "2",
+    "fee": "yes",
+    "name": "Tok Bor",
+    "operator": "OOO \"TOK BOR\"",
+    "payment:app": "yes",
+    "ref": "UZ110",
+    "website": "https://tokbor.uz/"
+  }
+},
+{
+  "type": "node",
+  "id": 12071321717,
+  "lat": 41.3593979,
+  "lon": 69.2782921,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "TOK BOR",
+    "capacity": "2",
+    "fee": "yes",
+    "name": "Tok Bor",
+    "operator": "OOO \"TOK BOR\"",
+    "payment:app": "yes",
+    "ref": "UZ113",
+    "website": "https://tokbor.uz/"
+  }
+},
+{
+  "type": "node",
+  "id": 12071325659,
+  "lat": 41.3041223,
+  "lon": 69.3066120,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "TOK BOR",
+    "capacity": "2",
+    "fee": "yes",
+    "name": "Tok Bor",
+    "operator": "OOO \"TOK BOR\"",
+    "payment:app": "yes",
+    "ref": "UZ115",
+    "website": "https://tokbor.uz/"
+  }
+},
+{
+  "type": "node",
+  "id": 12071375486,
+  "lat": 41.3050612,
+  "lon": 69.2526558,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "TOK BOR",
+    "capacity": "4",
+    "fee": "yes",
+    "name": "Tok Bor",
+    "operator": "OOO \"TOK BOR\"",
+    "payment:app": "yes",
+    "ref": "UZ116",
+    "website": "https://tokbor.uz/"
+  }
+},
+{
+  "type": "node",
+  "id": 12071379218,
+  "lat": 41.2411148,
+  "lon": 69.2124239,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "TOK BOR",
+    "capacity": "2",
+    "fee": "yes",
+    "name": "Tok Bor",
+    "operator": "OOO \"TOK BOR\"",
+    "payment:app": "yes",
+    "ref": "UZ120",
+    "website": "https://tokbor.uz/"
+  }
+},
+{
+  "type": "node",
+  "id": 12071435487,
+  "lat": 41.2407739,
+  "lon": 69.2121592,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "TOK BOR",
+    "capacity": "1",
+    "fee": "yes",
+    "name": "Tok Bor GB/T AC",
+    "operator": "OOO \"TOK BOR\"",
+    "payment:app": "yes",
+    "ref": "UZ122",
+    "website": "https://tokbor.uz/"
+  }
+},
+{
+  "type": "node",
+  "id": 12071494085,
+  "lat": 41.3439819,
+  "lon": 69.1992198,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "TOK BOR",
+    "capacity": "2",
+    "fee": "yes",
+    "name": "Tok Bor",
+    "operator": "OOO \"TOK BOR\"",
+    "payment:app": "yes",
+    "ref": "UZ125",
+    "website": "https://tokbor.uz/"
+  }
+},
+{
+  "type": "node",
+  "id": 12071499155,
+  "lat": 41.3454501,
+  "lon": 69.2045005,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "TOK BOR",
+    "capacity": "2",
+    "fee": "yes",
+    "name": "Tok Bor 120",
+    "operator": "OOO \"TOK BOR\"",
+    "payment:app": "yes",
+    "ref": "UZ129",
+    "website": "https://tokbor.uz/"
+  }
+},
+{
+  "type": "node",
+  "id": 12071499156,
+  "lat": 41.3437186,
+  "lon": 69.2054716,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "TOK BOR",
+    "capacity": "2",
+    "fee": "yes",
+    "name": "Tok Bor",
+    "operator": "OOO \"TOK BOR\"",
+    "payment:app": "yes",
+    "ref": "UZ130",
+    "website": "https://tokbor.uz/"
+  }
+},
+{
+  "type": "node",
+  "id": 12072811382,
+  "lat": 41.3309027,
+  "lon": 69.2714633,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "TOK BOR",
+    "capacity": "3",
+    "fee": "yes",
+    "name": "Tok Bor",
+    "operator": "OOO \"TOK BOR\"",
+    "payment:app": "yes",
+    "ref": "UZ135",
+    "website": "https://tokbor.uz/"
+  }
+},
+{
+  "type": "node",
+  "id": 12072849240,
+  "lat": 41.3098470,
+  "lon": 69.2723733,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "TOK BOR",
+    "capacity": "4",
+    "fee": "yes",
+    "name": "Tok Bor",
+    "operator": "OOO \"TOK BOR\"",
+    "payment:app": "yes",
+    "ref": "UZ138",
+    "website": "https://tokbor.uz/"
+  }
+},
+{
+  "type": "node",
+  "id": 12072867767,
+  "lat": 41.2928733,
+  "lon": 69.2107505,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "TOK BOR",
+    "capacity": "4",
+    "fee": "yes",
+    "name": "Tok Bor 120+160kW",
+    "operator": "OOO \"TOK BOR\"",
+    "payment:app": "yes",
+    "ref": "UZ145          UZ194",
+    "website": "https://tokbor.uz/"
+  }
+},
+{
+  "type": "node",
+  "id": 12072867768,
+  "lat": 41.2926686,
+  "lon": 69.2106272,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "TOK BOR",
+    "capacity": "1",
+    "fee": "yes",
+    "name": "Tok Bor HYBRID",
+    "operator": "OOO \"TOK BOR\"",
+    "payment:app": "yes",
+    "ref": "UZ403",
+    "website": "https://tokbor.uz/"
+  }
+},
+{
+  "type": "node",
+  "id": 12072927752,
+  "lat": 41.3088302,
+  "lon": 69.2424588,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "TOK BOR",
+    "capacity": "4",
+    "fee": "yes",
+    "name": "Tok Bor",
+    "operator": "OOO \"TOK BOR\"",
+    "payment:app": "yes",
+    "ref": "UZ149;UZ197",
+    "website": "https://tokbor.uz/"
+  }
+},
+{
+  "type": "node",
+  "id": 12072927753,
+  "lat": 41.3089227,
+  "lon": 69.2427518,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "TOK BOR",
+    "capacity": "1",
+    "fee": "yes",
+    "name": "Tok Bor HYBRID",
+    "operator": "OOO \"TOK BOR\"",
+    "payment:app": "yes",
+    "ref": "UZ412",
+    "website": "https://tokbor.uz/"
+  }
+},
+{
+  "type": "node",
+  "id": 12072935395,
+  "lat": 41.2976773,
+  "lon": 69.1750805,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "TOK BOR",
+    "capacity": "2",
+    "fee": "yes",
+    "name": "Tok Bor",
+    "operator": "OOO \"TOK BOR\"",
+    "payment:app": "yes",
+    "ref": "UZ148",
+    "website": "https://tokbor.uz/"
+  }
+},
+{
+  "type": "node",
+  "id": 12072939858,
+  "lat": 41.2480117,
+  "lon": 69.3257127,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "TOK BOR",
+    "capacity": "2",
+    "fee": "yes",
+    "name": "Tok Bor",
+    "operator": "OOO \"TOK BOR\"",
+    "payment:app": "yes",
+    "ref": "UZ147",
+    "website": "https://tokbor.uz/"
+  }
+},
+{
+  "type": "node",
+  "id": 12072973186,
+  "lat": 41.3066377,
+  "lon": 69.3373879,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "TOK BOR",
+    "capacity": "4",
+    "fee": "yes",
+    "name": "Tok Bor",
+    "operator": "OOO \"TOK BOR\"",
+    "payment:app": "yes",
+    "ref": "UZ151 UZ152",
+    "website": "https://tokbor.uz/"
+  }
+},
+{
+  "type": "node",
+  "id": 12072973187,
+  "lat": 41.3063637,
+  "lon": 69.3376861,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "TOK BOR",
+    "capacity": "2",
+    "fee": "yes",
+    "name": "Tok Bor",
+    "operator": "OOO \"TOK BOR\"",
+    "payment:app": "yes",
+    "ref": "UZ257",
+    "website": "https://tokbor.uz/"
+  }
+},
+{
+  "type": "node",
+  "id": 12072979174,
+  "lat": 41.3105166,
+  "lon": 69.2688758,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "TOK BOR",
+    "capacity": "2",
+    "fee": "yes",
+    "name": "Tok Bor",
+    "operator": "OOO \"TOK BOR\"",
+    "payment:app": "yes",
+    "ref": "UZ154",
+    "website": "https://tokbor.uz/"
+  }
+},
+{
+  "type": "node",
+  "id": 12072982438,
+  "lat": 41.2764836,
+  "lon": 69.2046280,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "TOK BOR",
+    "capacity": "2",
+    "fee": "yes",
+    "name": "Tok Bor",
+    "operator": "OOO \"TOK BOR\"",
+    "payment:app": "yes",
+    "ref": "UZ150",
+    "website": "https://tokbor.uz/"
+  }
+},
+{
+  "type": "node",
+  "id": 12073009940,
+  "lat": 41.2719027,
+  "lon": 69.2617028,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "TOK BOR",
+    "capacity": "2",
+    "fee": "yes",
+    "name": "Tok Bor",
+    "operator": "OOO \"TOK BOR\"",
+    "payment:app": "yes",
+    "ref": "UZ158",
+    "website": "https://tokbor.uz/"
+  }
+},
+{
+  "type": "node",
+  "id": 12073018191,
+  "lat": 41.3378152,
+  "lon": 69.2227610,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "TOK BOR",
+    "capacity": "2",
+    "fee": "yes",
+    "name": "Tok Bor",
+    "operator": "OOO \"TOK BOR\"",
+    "payment:app": "yes",
+    "ref": "UZ160",
+    "website": "https://tokbor.uz/"
+  }
+},
+{
+  "type": "node",
+  "id": 12073230708,
+  "lat": 41.3392806,
+  "lon": 69.2063350,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "TOK BOR",
+    "capacity": "4",
+    "fee": "yes",
+    "name": "Tok Bor",
+    "operator": "OOO \"TOK BOR\"",
+    "payment:app": "yes",
+    "ref": "UZ172",
+    "website": "https://tokbor.uz/"
+  }
+},
+{
+  "type": "node",
+  "id": 12073256815,
+  "lat": 41.3255956,
+  "lon": 69.3357340,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "TOK BOR",
+    "capacity": "2",
+    "fee": "yes",
+    "name": "Tok Bor",
+    "operator": "OOO \"TOK BOR\"",
+    "payment:app": "yes",
+    "ref": "UZ175",
+    "website": "https://tokbor.uz/"
+  }
+},
+{
+  "type": "node",
+  "id": 12073314120,
+  "lat": 41.3125689,
+  "lon": 69.2940161,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "TOK BOR",
+    "capacity": "5",
+    "fee": "yes",
+    "name": "Tok Bor 120 140 160 kW",
+    "operator": "OOO \"TOK BOR\"",
+    "payment:app": "yes",
+    "ref": "UZ178   UZ179   UZ398",
+    "website": "https://tokbor.uz/"
+  }
+},
+{
+  "type": "node",
+  "id": 12073320029,
+  "lat": 41.2979578,
+  "lon": 69.3116656,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "TOK BOR",
+    "capacity": "2",
+    "fee": "yes",
+    "name": "Tok Bor",
+    "operator": "OOO \"TOK BOR\"",
+    "payment:app": "yes",
+    "ref": "UZ180",
+    "website": "https://tokbor.uz/"
+  }
+},
+{
+  "type": "node",
+  "id": 12073381251,
+  "lat": 41.3120159,
+  "lon": 69.3173134,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "TOK BOR",
+    "capacity": "2",
+    "fee": "yes",
+    "name": "Tok Bor",
+    "operator": "OOO \"TOK BOR\"",
+    "payment:app": "yes",
+    "ref": "UZ188",
+    "website": "https://tokbor.uz/"
+  }
+},
+{
+  "type": "node",
+  "id": 12073432516,
+  "lat": 41.3242706,
+  "lon": 69.2960818,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "TOK BOR",
+    "capacity": "4",
+    "fee": "yes",
+    "name": "Tok Bor",
+    "operator": "OOO \"TOK BOR\"",
+    "payment:app": "yes",
+    "ref": "UZ195",
+    "website": "https://tokbor.uz/"
+  }
+},
+{
+  "type": "node",
+  "id": 12074560300,
+  "lat": 41.3040150,
+  "lon": 69.3051662,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "TOK BOR",
+    "capacity": "5",
+    "fee": "yes",
+    "name": "Tok Bor",
+    "operator": "OOO \"TOK BOR\"",
+    "payment:app": "yes",
+    "ref": "UZ198 UZ199 UZ200",
+    "website": "https://tokbor.uz/"
+  }
+},
+{
+  "type": "node",
+  "id": 12074560301,
+  "lat": 41.3039336,
+  "lon": 69.3053539,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "TOK BOR",
+    "capacity": "1",
+    "fee": "yes",
+    "name": "Tok Bor HYBRID",
+    "operator": "OOO \"TOK BOR\"",
+    "payment:app": "yes",
+    "ref": "UZ502",
+    "website": "https://tokbor.uz/"
+  }
+},
+{
+  "type": "node",
+  "id": 12074699576,
+  "lat": 41.3045793,
+  "lon": 69.3036732,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "TOK BOR",
+    "capacity": "2",
+    "fee": "yes",
+    "name": "Tok Bor",
+    "operator": "OOO \"TOK BOR\"",
+    "payment:app": "yes",
+    "ref": "UZ216",
+    "website": "https://tokbor.uz/"
+  }
+},
+{
+  "type": "node",
+  "id": 12074707454,
+  "lat": 41.2523047,
+  "lon": 69.3222085,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "TOK BOR",
+    "capacity": "2",
+    "fee": "yes",
+    "name": "Tok Bor",
+    "operator": "OOO \"TOK BOR\"",
+    "payment:app": "yes",
+    "ref": "UZ215",
+    "website": "https://tokbor.uz/"
+  }
+},
+{
+  "type": "node",
+  "id": 12074717893,
+  "lat": 41.2915404,
+  "lon": 69.2845547,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "TOK BOR",
+    "capacity": "2",
+    "fee": "yes",
+    "name": "Tok Bor",
+    "operator": "OOO \"TOK BOR\"",
+    "payment:app": "yes",
+    "ref": "UZ217",
+    "website": "https://tokbor.uz/"
+  }
+},
+{
+  "type": "node",
+  "id": 12074767280,
+  "lat": 41.2601102,
+  "lon": 69.2233408,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "TOK BOR",
+    "capacity": "2",
+    "fee": "yes",
+    "name": "Tok Bor",
+    "operator": "OOO \"TOK BOR\"",
+    "payment:app": "yes",
+    "ref": "UZ222",
+    "website": "https://tokbor.uz/"
+  }
+},
+{
+  "type": "node",
+  "id": 12074808404,
+  "lat": 41.3558907,
+  "lon": 69.2307531,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "TOK BOR",
+    "capacity": "4",
+    "fee": "yes",
+    "name": "Tok Bor",
+    "operator": "OOO \"TOK BOR\"",
+    "payment:app": "yes",
+    "ref": "UZ236 UZ237",
+    "website": "https://tokbor.uz/"
+  }
+},
+{
+  "type": "node",
+  "id": 12074955468,
+  "lat": 41.2864511,
+  "lon": 69.2742263,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "TOK BOR",
+    "capacity": "2",
+    "fee": "yes",
+    "name": "Tok Bor",
+    "operator": "OOO \"TOK BOR\"",
+    "payment:app": "yes",
+    "ref": "UZ248",
+    "website": "https://tokbor.uz/"
+  }
+},
+{
+  "type": "node",
+  "id": 12074977078,
+  "lat": 41.2418400,
+  "lon": 69.2129468,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "TOK BOR",
+    "capacity": "2",
+    "fee": "yes",
+    "name": "Tok Bor",
+    "operator": "OOO \"TOK BOR\"",
+    "payment:app": "yes",
+    "ref": "UZ249",
+    "website": "https://tokbor.uz/"
+  }
+},
+{
+  "type": "node",
+  "id": 12075156421,
+  "lat": 41.2676024,
+  "lon": 69.2420143,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "TOK BOR",
+    "capacity": "2",
+    "fee": "yes",
+    "name": "Tok Bor",
+    "operator": "OOO \"TOK BOR\"",
+    "payment:app": "yes",
+    "ref": "UZ353 UZ355",
+    "website": "https://tokbor.uz/"
+  }
+},
+{
+  "type": "node",
+  "id": 12079465501,
+  "lat": 41.3537796,
+  "lon": 69.3470459,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "TOK BOR",
+    "capacity": "3",
+    "fee": "yes",
+    "name": "Tok Bor",
+    "operator": "OOO \"TOK BOR\"",
+    "ref": "UZ261",
+    "website": "https://tokbor.uz/"
+  }
+},
+{
+  "type": "node",
+  "id": 12079475883,
+  "lat": 41.3508854,
+  "lon": 69.3313682,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "TOK BOR",
+    "capacity": "2",
+    "fee": "yes",
+    "name": "Tok Bor",
+    "operator": "OOO \"TOK BOR\"",
+    "payment:app": "yes",
+    "ref": "UZ260",
+    "website": "https://tokbor.uz/"
+  }
+},
+{
+  "type": "node",
+  "id": 12079535270,
+  "lat": 41.3711523,
+  "lon": 69.2608180,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "TOK BOR",
+    "capacity": "2",
+    "fee": "yes",
+    "name": "Tok Bor",
+    "operator": "OOO \"TOK BOR\"",
+    "payment:app": "yes",
+    "ref": "UZ271",
+    "website": "https://tokbor.uz/"
+  }
+},
+{
+  "type": "node",
+  "id": 12079569049,
+  "lat": 41.2782851,
+  "lon": 69.2147423,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "TOK BOR",
+    "capacity": "6",
+    "fee": "yes",
+    "name": "Tok Bor",
+    "operator": "OOO \"TOK BOR\"",
+    "payment:app": "yes",
+    "ref": "UZ283 UZ283 UZ401 UZ402",
+    "website": "https://tokbor.uz/"
+  }
+},
+{
+  "type": "node",
+  "id": 12079569050,
+  "lat": 41.3076662,
+  "lon": 69.2692254,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "TOK BOR",
+    "capacity": "6",
+    "fee": "yes",
+    "name": "Tok Bor",
+    "operator": "OOO \"TOK BOR\"",
+    "payment:app": "yes",
+    "ref": "UZ286",
+    "website": "https://tokbor.uz/"
+  }
+},
+{
+  "type": "node",
+  "id": 12079622088,
+  "lat": 41.2849099,
+  "lon": 69.1850036,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "TOK BOR",
+    "capacity": "6",
+    "fee": "yes",
+    "name": "Tok Bor",
+    "operator": "OOO \"TOK BOR\"",
+    "payment:app": "yes",
+    "ref": "UZ295 UZ296",
+    "website": "https://tokbor.uz/"
+  }
+},
+{
+  "type": "node",
+  "id": 12079656043,
+  "lat": 41.3556003,
+  "lon": 69.3757679,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "TOK BOR",
+    "capacity": "6",
+    "fee": "yes",
+    "name": "Tok Bor",
+    "operator": "OOO \"TOK BOR\"",
+    "payment:app": "yes",
+    "ref": "UZ305 UZ306",
+    "website": "https://tokbor.uz/"
+  }
+},
+{
+  "type": "node",
+  "id": 12079762739,
+  "lat": 41.3616841,
+  "lon": 69.2894254,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "TOK BOR",
+    "capacity": "2",
+    "fee": "yes",
+    "name": "Tok Bor",
+    "operator": "OOO \"TOK BOR\"",
+    "payment:app": "yes",
+    "ref": "UZ308",
+    "website": "https://tokbor.uz/"
+  }
+},
+{
+  "type": "node",
+  "id": 12079767728,
+  "lat": 41.3081684,
+  "lon": 69.1933699,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "TOK BOR",
+    "capacity": "2",
+    "fee": "yes",
+    "name": "Tok Bor",
+    "operator": "OOO \"TOK BOR\"",
+    "payment:app": "yes",
+    "ref": "UZ309",
+    "website": "https://tokbor.uz/"
+  }
+},
+{
+  "type": "node",
+  "id": 12079784691,
+  "lat": 41.3612568,
+  "lon": 69.3021340,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "TOK BOR",
+    "capacity": "2",
+    "fee": "yes",
+    "name": "Tok Bor",
+    "operator": "OOO \"TOK BOR\"",
+    "payment:app": "yes",
+    "ref": "UZ310",
+    "website": "https://tokbor.uz/"
+  }
+},
+{
+  "type": "node",
+  "id": 12079853363,
+  "lat": 41.3001513,
+  "lon": 69.2037694,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "TOK BOR",
+    "capacity": "2",
+    "fee": "yes",
+    "name": "Tok Bor",
+    "operator": "OOO \"TOK BOR\"",
+    "payment:app": "yes",
+    "ref": "UZ322",
+    "website": "https://tokbor.uz/"
+  }
+},
+{
+  "type": "node",
+  "id": 12079914211,
+  "lat": 41.2511854,
+  "lon": 69.3557501,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "TOK BOR",
+    "capacity": "5",
+    "fee": "yes",
+    "name": "Tok Bor",
+    "operator": "OOO \"TOK BOR\"",
+    "payment:app": "yes",
+    "ref": "UZ327",
+    "website": "https://tokbor.uz/"
+  }
+},
+{
+  "type": "node",
+  "id": 12079944284,
+  "lat": 41.3582557,
+  "lon": 69.3365934,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "TOK BOR",
+    "capacity": "2",
+    "fee": "yes",
+    "name": "Tok Bor",
+    "operator": "OOO \"TOK BOR\"",
+    "payment:app": "yes",
+    "ref": "UZ332",
+    "website": "https://tokbor.uz/"
+  }
+},
+{
+  "type": "node",
+  "id": 12079964920,
+  "lat": 41.2951973,
+  "lon": 69.2252966,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "TOK BOR",
+    "capacity": "3",
+    "fee": "yes",
+    "name": "Tok Bor",
+    "operator": "OOO \"TOK BOR\"",
+    "payment:app": "yes",
+    "ref": "UZ331",
+    "website": "https://tokbor.uz/"
+  }
+},
+{
+  "type": "node",
+  "id": 12079985832,
+  "lat": 41.3273149,
+  "lon": 69.3249303,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "TOK BOR",
+    "capacity": "2",
+    "fee": "yes",
+    "name": "Tok Bor",
+    "operator": "OOO \"TOK BOR\"",
+    "payment:app": "yes",
+    "ref": "UZ333",
+    "website": "https://tokbor.uz/"
+  }
+},
+{
+  "type": "node",
+  "id": 12079986956,
+  "lat": 41.3217233,
+  "lon": 69.2831198,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "TOK BOR",
+    "capacity": "4",
+    "fee": "yes",
+    "name": "Tok Bor",
+    "operator": "OOO \"TOK BOR\"",
+    "payment:app": "yes",
+    "ref": "UZ335 UZ336",
+    "website": "https://tokbor.uz/"
+  }
+},
+{
+  "type": "node",
+  "id": 12080122878,
+  "lat": 41.2476481,
+  "lon": 69.2082430,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "TOK BOR",
+    "capacity": "2",
+    "fee": "yes",
+    "name": "Tok Bor",
+    "operator": "OOO \"TOK BOR\"",
+    "payment:app": "yes",
+    "ref": "UZ391",
+    "website": "https://tokbor.uz/"
+  }
+},
+{
+  "type": "node",
+  "id": 12082162744,
+  "lat": 41.2368851,
+  "lon": 69.2092898,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "TOK BOR",
+    "capacity": "3",
+    "fee": "yes",
+    "name": "Tok Bor",
+    "operator": "OOO \"TOK BOR\"",
+    "payment:app": "yes",
+    "ref": "UZ399",
+    "website": "https://tokbor.uz/"
+  }
+},
+{
+  "type": "node",
+  "id": 12082266250,
+  "lat": 41.3333340,
+  "lon": 69.3750066,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "TOK BOR",
+    "capacity": "3",
+    "fee": "yes",
+    "name": "Tok Bor",
+    "operator": "OOO \"TOK BOR\"",
+    "payment:app": "yes",
+    "ref": "UZ430",
+    "website": "https://tokbor.uz/"
+  }
+},
+{
+  "type": "node",
+  "id": 12082364171,
+  "lat": 41.3675071,
+  "lon": 69.3271093,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "TOK BOR",
+    "capacity": "2",
+    "fee": "yes",
+    "name": "Tok Bor",
+    "operator": "OOO \"TOK BOR\"",
+    "payment:app": "yes",
+    "ref": "UZ438",
+    "website": "https://tokbor.uz/"
+  }
+},
+{
+  "type": "node",
+  "id": 12082384115,
+  "lat": 41.3474676,
+  "lon": 69.2809129,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "TOK BOR",
+    "capacity": "3",
+    "fee": "yes",
+    "name": "Tok Bor",
+    "operator": "OOO \"TOK BOR\"",
+    "payment:app": "yes",
+    "ref": "UZ448",
+    "website": "https://tokbor.uz/"
+  }
+},
+{
+  "type": "node",
+  "id": 12082598114,
+  "lat": 41.3720579,
+  "lon": 69.3230498,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "TOK BOR",
+    "capacity": "1",
+    "fee": "yes",
+    "name": "Tok Bor",
+    "operator": "OOO \"TOK BOR\"",
+    "payment:app": "yes",
+    "ref": "UZ460",
+    "website": "https://tokbor.uz/"
+  }
+},
+{
+  "type": "node",
+  "id": 12082603320,
+  "lat": 41.3131105,
+  "lon": 69.2501882,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "TOK BOR",
+    "capacity": "4",
+    "fee": "yes",
+    "name": "Tok Bor",
+    "operator": "OOO \"TOK BOR\"",
+    "payment:app": "yes",
+    "ref": "UZ461 UZ462",
+    "website": "https://tokbor.uz/"
+  }
+},
+{
+  "type": "node",
+  "id": 12082761273,
+  "lat": 41.2899320,
+  "lon": 69.3209883,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "TOK BOR",
+    "capacity": "3",
+    "fee": "yes",
+    "name": "Tok Bor",
+    "operator": "OOO \"TOK BOR\"",
+    "payment:app": "yes",
+    "ref": "UZ476",
+    "website": "https://tokbor.uz/"
+  }
+},
+{
+  "type": "node",
+  "id": 12082776092,
+  "lat": 41.3044861,
+  "lon": 69.2829237,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "TOK BOR",
+    "capacity": "2",
+    "fee": "yes",
+    "name": "Tok Bor",
+    "operator": "OOO \"TOK BOR\"",
+    "ref": "UZ478",
+    "website": "https://tokbor.uz/"
+  }
+},
+{
+  "type": "node",
+  "id": 12082788795,
+  "lat": 41.3196404,
+  "lon": 69.2271260,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "TOK BOR",
+    "capacity": "2",
+    "fee": "yes",
+    "name": "Tok Bor",
+    "operator": "OOO \"TOK BOR\"",
+    "payment:app": "yes",
+    "ref": "UZ479",
+    "website": "https://tokbor.uz/"
+  }
+},
+{
+  "type": "node",
+  "id": 12082824804,
+  "lat": 41.3195116,
+  "lon": 69.2503737,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "TOK BOR",
+    "capacity": "12",
+    "fee": "yes",
+    "name": "Tok Bor",
+    "operator": "OOO \"TOK BOR\"",
+    "payment:app": "yes",
+    "ref": "UZ488 UZ489 UZ490 UZ491",
+    "website": "https://tokbor.uz/"
+  }
+},
+{
+  "type": "node",
+  "id": 12082863153,
+  "lat": 41.3372665,
+  "lon": 69.3151527,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "TOK BOR",
+    "capacity": "3",
+    "fee": "yes",
+    "name": "Tok Bor",
+    "operator": "OOO \"TOK BOR\"",
+    "payment:app": "yes",
+    "ref": "UZ499",
+    "website": "https://tokbor.uz/"
+  }
+},
+{
+  "type": "node",
+  "id": 12082895118,
+  "lat": 41.2522727,
+  "lon": 69.2520847,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "TOK BOR",
+    "capacity": "2",
+    "fee": "yes",
+    "name": "Tok Bor",
+    "operator": "OOO \"TOK BOR\"",
+    "payment:app": "yes",
+    "ref": "UZ507",
+    "website": "https://tokbor.uz/"
+  }
+},
+{
+  "type": "node",
+  "id": 12082899747,
+  "lat": 41.2828283,
+  "lon": 69.3027089,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "TOK BOR",
+    "capacity": "1",
+    "fee": "yes",
+    "name": "Tok Bor",
+    "operator": "OOO \"TOK BOR\"",
+    "payment:app": "yes",
+    "ref": "UZ503",
+    "website": "https://tokbor.uz/"
+  }
+},
+{
+  "type": "node",
+  "id": 12082908098,
+  "lat": 41.2371839,
+  "lon": 69.2135043,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "TOK BOR",
+    "capacity": "3",
+    "fee": "yes",
+    "name": "Tok Bor",
+    "operator": "OOO \"TOK BOR\"",
+    "payment:app": "yes",
+    "ref": "UZ508",
+    "website": "https://tokbor.uz/"
+  }
+},
+{
+  "type": "node",
+  "id": 12084382380,
+  "lat": 41.3013568,
+  "lon": 69.2477239,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "TOK BOR",
+    "capacity": "2",
+    "fee": "yes",
+    "name": "Tok Bor",
+    "operator": "OOO \"TOK BOR\"",
+    "payment:app": "yes",
+    "ref": "UZ515 UZ516",
+    "website": "https://tokbor.uz/"
+  }
+},
+{
+  "type": "node",
+  "id": 12084385340,
+  "lat": 41.3513114,
+  "lon": 69.2461512,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "TOK BOR",
+    "capacity": "2",
+    "fee": "yes",
+    "name": "Tok Bor",
+    "operator": "OOO \"TOK BOR\"",
+    "payment:app": "yes",
+    "ref": "UZ517 UZ518",
+    "website": "https://tokbor.uz/"
+  }
+},
+{
+  "type": "node",
+  "id": 12119990428,
+  "lat": 41.2421187,
+  "lon": 69.2192690,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "TOK BOR",
+    "capacity": "2",
+    "fee": "yes",
+    "name": "Tok Bor",
+    "operator": "OOO \"TOK BOR\"",
+    "payment:app": "yes",
+    "ref": "UZ544",
+    "website": "https://tokbor.uz/"
+  }
+},
+{
+  "type": "node",
+  "id": 12119991360,
+  "lat": 41.3037261,
+  "lon": 69.3154754,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "TOK BOR",
+    "capacity": "4",
+    "fee": "yes",
+    "name": "Tok Bor",
+    "operator": "OOO \"TOK BOR\"",
+    "payment:app": "yes",
+    "ref": "UZ545",
+    "website": "https://tokbor.uz/"
+  }
+},
+{
+  "type": "node",
+  "id": 12121476693,
+  "lat": 41.3600264,
+  "lon": 69.2850496,
+  "tags": {
+    "access": "private",
+    "amenity": "charging_station",
+    "brand": "GreenTE АО \"НЭС\"",
+    "capacity": "2",
+    "contact:phone": "+998880171088",
+    "fee": "yes",
+    "operator": "TOSHELECTROAPPARAT",
+    "payment:app": "yes",
+    "phone": "+998881001881",
+    "phone:mobile": "+998881006339",
+    "website": "https://greente.uz"
+  }
+},
+{
+  "type": "node",
+  "id": 12121483354,
+  "lat": 41.2939178,
+  "lon": 69.2645549,
+  "tags": {
+    "amenity": "charging_station",
+    "brand": "TOK BOR",
+    "capacity": "2",
+    "fee": "yes",
+    "name": "Tok Bor",
+    "operator": "OOO \"TOK BOR\"",
+    "payment:app": "yes",
+    "ref": "UZ549",
+    "website": "https://tokbor.uz/"
+  }
+},
+{
+  "type": "node",
+  "id": 12121497623,
+  "lat": 41.2766858,
+  "lon": 69.2451189,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "TOK BOR",
+    "capacity": "3",
+    "fee": "yes",
+    "name": "Tok Bor",
+    "operator": "OOO \"TOK BOR\"",
+    "payment:app": "yes",
+    "ref": "UZ550",
+    "website": "https://tokbor.uz/"
+  }
+},
+{
+  "type": "node",
+  "id": 12121503167,
+  "lat": 41.3665372,
+  "lon": 69.2868364,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "TOK BOR",
+    "capacity": "4",
+    "fee": "yes",
+    "name": "Tok Bor",
+    "operator": "OOO \"TOK BOR\"",
+    "payment:app": "yes",
+    "ref": "UZ551",
+    "website": "https://tokbor.uz/"
+  }
+},
+{
+  "type": "node",
+  "id": 12125937640,
+  "lat": 41.3123786,
+  "lon": 69.2833726,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "TOK BOR",
+    "capacity": "6",
+    "fee": "yes",
+    "name": "Tok Bor",
+    "operator": "OOO \"TOK BOR\"",
+    "payment:app": "yes",
+    "ref": "UZ606",
+    "website": "https://tokbor.uz/"
+  }
+},
+{
+  "type": "node",
+  "id": 12137448771,
+  "lat": 41.2868412,
+  "lon": 69.3392981,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "TOK BOR",
+    "capacity": "1",
+    "fee": "yes",
+    "name": "Tok Bor",
+    "operator": "OOO \"TOK BOR\"",
+    "payment:app": "yes",
+    "ref": "UZ615",
+    "website": "https://tokbor.uz/"
+  }
+},
+{
+  "type": "node",
+  "id": 12137488356,
+  "lat": 41.2636705,
+  "lon": 69.2657676,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "TOK BOR",
+    "capacity": "2",
+    "fee": "yes",
+    "name": "Tok Bor",
+    "operator": "OOO \"TOK BOR\"",
+    "payment:app": "yes",
+    "ref": "UZ616 UZ617",
+    "website": "https://tokbor.uz/"
+  }
+},
+{
+  "type": "node",
+  "id": 12137499323,
+  "lat": 41.2647278,
+  "lon": 69.2674327,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "TOK BOR",
+    "capacity": "2",
+    "fee": "yes",
+    "name": "Tok Bor",
+    "operator": "OOO \"TOK BOR\"",
+    "payment:app": "yes",
+    "ref": "UZ618 UZ619",
+    "website": "https://tokbor.uz/"
+  }
+},
+{
+  "type": "node",
+  "id": 12141256825,
+  "lat": 41.3035330,
+  "lon": 69.2334647,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "TOK BOR",
+    "capacity": "2",
+    "fee": "yes",
+    "name": "Tok Bor",
+    "operator": "OOO \"TOK BOR\"",
+    "payment:app": "yes",
+    "ref": "UZ557",
+    "website": "https://tokbor.uz/"
+  }
+},
+{
+  "type": "node",
+  "id": 12141294360,
+  "lat": 41.3167413,
+  "lon": 69.3566550,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "TOK BOR",
+    "capacity": "2",
+    "fee": "yes",
+    "name": "Tok Bor",
+    "operator": "OOO \"TOK BOR\"",
+    "payment:app": "yes",
+    "ref": "UZ558",
+    "website": "https://tokbor.uz/"
+  }
+},
+{
+  "type": "node",
+  "id": 12141357739,
+  "lat": 41.2807082,
+  "lon": 69.2422535,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "TOK BOR",
+    "capacity": "2",
+    "fee": "yes",
+    "name": "Tok Bor",
+    "operator": "OOO \"TOK BOR\"",
+    "payment:app": "yes",
+    "website": "https://tokbor.uz/"
+  }
+},
+{
+  "type": "node",
+  "id": 12154732902,
+  "lat": 41.2776269,
+  "lon": 69.2745135,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "TOK BOR",
+    "capacity": "2",
+    "fee": "yes",
+    "name": "Tok Bor",
+    "operator": "OOO \"TOK BOR\"",
+    "payment:app": "yes",
+    "ref": "UZ624 UZ558",
+    "website": "https://tokbor.uz/"
+  }
+},
+{
+  "type": "node",
+  "id": 12154762672,
+  "lat": 41.3217551,
+  "lon": 69.2946996,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "TOK BOR",
+    "capacity": "3",
+    "fee": "yes",
+    "name": "Tok Bor",
+    "operator": "OOO \"TOK BOR\"",
+    "payment:app": "yes",
+    "website": "https://tokbor.uz/"
+  }
+},
+{
+  "type": "node",
+  "id": 12154784492,
+  "lat": 41.3196931,
+  "lon": 69.3013081,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "TOK BOR",
+    "capacity": "2",
+    "fee": "yes",
+    "name": "Tok Bor",
+    "operator": "OOO \"TOK BOR\"",
+    "payment:app": "yes",
+    "ref": "UZ563",
+    "website": "https://tokbor.uz/"
+  }
+},
+{
+  "type": "node",
+  "id": 12234571861,
+  "lat": 41.3552002,
+  "lon": 69.3445035,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "Tezroq Locomotiv",
+    "capacity": "3",
+    "contact:phone": "+998 881 006 339",
+    "fee": "yes",
+    "operator": "ИП \"TOSHELECTROAPPARAT\"",
+    "payment:app": "yes",
+    "phone": "+998 881 001 881",
+    "phone:mobile": "+998 880 171 088",
+    "website": "https://biz.tezroq.net/"
+  }
+},
+{
+  "type": "node",
+  "id": 12350528552,
+  "lat": 41.3728376,
+  "lon": 69.3107387,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "ND CHARGER",
+    "capacity": "2",
+    "charge": "2100 UZS",
+    "fee": "yes",
+    "payment:app": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 12350528553,
+  "lat": 41.3728000,
+  "lon": 69.3107605,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "ND CHARGER",
+    "capacity": "2",
+    "charge": "2100 UZS",
+    "fee": "yes",
+    "payment:app": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 12749708189,
+  "lat": 41.3560393,
+  "lon": 69.2038840,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "PRO-TOK",
+    "capacity": "2",
+    "fee": "yes",
+    "name": "PRO-TOK",
+    "operator": "OOO \"PRO-TOK\"",
+    "payment:app": "yes",
+    "website": "https://www.pro-tok.uz/"
+  }
+},
+{
+  "type": "node",
+  "id": 12749741806,
+  "lat": 41.3416935,
+  "lon": 69.3369718,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "PRO-TOK",
+    "capacity": "5",
+    "fee": "yes",
+    "name": "PRO-TOK",
+    "operator": "OOO \"PRO-TOK\"",
+    "payment:app": "yes",
+    "website": "https://www.pro-tok.uz/"
+  }
+},
+{
+  "type": "node",
+  "id": 12909543164,
+  "lat": 41.2779520,
+  "lon": 69.2168986,
+  "tags": {
+    "amenity": "charging_station"
+  }
+},
+{
+  "type": "node",
+  "id": 12917887415,
+  "lat": 41.2871239,
+  "lon": 69.2434692,
+  "tags": {
+    "amenity": "charging_station",
+    "capacity": "4"
+  }
+},
+{
+  "type": "node",
+  "id": 13113957112,
+  "lat": 41.2933073,
+  "lon": 69.2348669,
+  "tags": {
+    "amenity": "charging_station",
+    "capacity": "6"
+  }
+},
+{
+  "type": "node",
+  "id": 13485395244,
+  "lat": 41.2801847,
+  "lon": 69.2242946,
+  "tags": {
+    "amenity": "charging_station",
+    "brand": "SPEKTR"
+  }
+},
+{
+  "type": "node",
+  "id": 13587240602,
+  "lat": 41.2859374,
+  "lon": 69.2257615,
+  "tags": {
+    "amenity": "charging_station"
+  }
+},
+{
+  "type": "node",
+  "id": 13695287034,
+  "lat": 41.3291252,
+  "lon": 69.2795495,
+  "tags": {
+    "amenity": "charging_station",
+    "operator": "TOKBOR"
+  }
+},
+{
+  "type": "node",
+  "id": 13707079244,
+  "lat": 41.2918971,
+  "lon": 69.2569071,
+  "tags": {
+    "amenity": "charging_station",
+    "bicycle": "no",
+    "capacity:motorcar": "2",
+    "operator": "OOO \"TOK BOR\""
+  }
+},
+{
+  "type": "node",
+  "id": 13801879701,
+  "lat": 41.2878144,
+  "lon": 69.2430334,
+  "tags": {
+    "amenity": "charging_station",
+    "name": "Tok Bor"
+  }
+},
+{
+  "type": "node",
+  "id": 13810888754,
+  "lat": 41.3111925,
+  "lon": 69.3280961,
+  "tags": {
+    "amenity": "charging_station",
+    "brand": "KWatt",
+    "capacity": "2",
+    "covered": "no",
+    "fee": "yes",
+    "name": "KWatt",
+    "network": "KWatt",
+    "operator": "KWatt"
+  }
+}
+
+  ]
+}
